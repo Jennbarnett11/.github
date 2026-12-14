@@ -17,10 +17,9 @@ APEX helps companies, investors, and public and nonprofit organizations measure 
 
 The APEX Learning & Evaluation Architecture asks the same questions of a community program, a performance system or an AI tool: is it aimed at the right goal, can the team support it, are the numbers right, who owns it, and is it delivering?
 
-### Research & practice
+### Research
 
-- **[Homelessness Response Lab](https://homelessresponselab.com):** free tools and rigorous evaluation for the organizations working to resolve homelessness
-- Research repositories and studies are published here as they are released.
+Studies and their code are published here as they are released.
 
 ### Contact
 
